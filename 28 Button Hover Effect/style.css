@@ -1,0 +1,74 @@
+@import 'https://fonts.googleapis.com/css?family=Comfortaa:300,400,700&subset=cyrillic,cyrillic-ext,latin-ext';
+
+
+:root {
+  --color-1: rgb(255, 123, 0);
+  --color-2: rgb(0, 104, 240);
+  --white: #fff;
+}
+
+.container {
+  background: #272b34;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+button {
+  color: var(--color-1);
+  background: transparent;
+  border-width: 2px;
+  border-style: solid;
+  border-color: var(--color-1);
+  position: relative;
+  display: inline-block;
+  padding: 0.7em 2em;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  font-family: Comfortaa;
+  font-weight: bold
+}
+
+button:before,
+button:after {
+  content: '';
+  display: block;
+  position: absolute;
+  border-color: var(--color-1);
+  box-sizing: border-box;
+  border-style: solid;
+  width: 1em;
+  height: 1em;
+  transition: all 0.3s ease-in-out
+}
+
+button:before {
+  top: -6px;
+  left: -6px;
+  border-width: 2px 0 0 2px;
+  z-index: 5;
+}
+
+button:after {
+  bottom: -6px;
+  right: -6px;
+  border-width: 0 2px 2px 0;
+}
+
+button:hover:before,
+button:hover:after {
+  width: calc(100% + 12px);
+  height: calc(100% + 12px);
+  border-color: var(--color-2)
+}
+
+button:hover {
+  color: var(--white);
+  background-color: var(--color-2);
+  border-color: var(--color-2)
+}
+
+/* FIN */

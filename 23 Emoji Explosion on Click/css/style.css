@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #0e1014;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    user-select: none;
+    cursor: pointer;
+}
+
+.emoji {
+    position: absolute;
+    font-size: 2rem;
+    pointer-events: none;
+    animation: pop var(--duration, 1s) ease-out forwards;
+    transform: rotate(var(--rotation, 0deg));
+}
+
+@keyframes pop {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0) rotate(0deg);
+    }
+
+    100% {
+        opacity: .7;
+        transform: translate(var(--x), var(--y)) scale(1) rotate(var(--rotation, 360deg));
+    }
+}

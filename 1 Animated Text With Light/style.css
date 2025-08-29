@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Cabin+Sketch:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color: #ff0000;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #080a11;
+  font-family: "Cabin Sketch", sans-serif;
+}
+
+.texto {
+  display: flex;
+  gap: 5px;
+  font-size: 30px;
+  font-size: 5rem;
+}
+
+
+.letra {
+  animation: efecto 2s linear infinite;
+}
+
+@keyframes efecto {
+
+  0%,
+  100% {
+    color: white;
+    text-shadow: 0 0 15px var(--color), 0 0 20px var(--color), 0 0 30px var(--color), 0 0 40px var(--color);
+  }
+
+  5%,
+  95% {
+    color: #161616;
+    text-shadow: none;
+  }
+}

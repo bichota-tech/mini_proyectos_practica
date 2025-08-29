@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all .2s linear;
+}
+
+
+.page_404 {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.page_404 div {
+    line-height: 1rem;
+
+}
+
+.page_404 div h1 {
+    position: relative;
+    text-align: center;
+    font-size: 7rem;
+    font-weight: 700;
+    color: #ff6b6b;
+    z-index: 1;
+
+}
+
+.page_404 div img {
+    width: 25rem;
+}
+
+.page_404 p {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #ff6b6b;
+
+}
+
+.page_404 span {
+    font-size: 1.2rem;
+    color: #666;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.page_404 button {
+    background-color: #ff6b6b;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.page_404 button:hover {
+    background-color: #e63946;
+}
